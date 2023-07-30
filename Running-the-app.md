@@ -1,0 +1,1 @@
+to run this app just do npm run serve
