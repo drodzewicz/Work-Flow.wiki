@@ -1,0 +1,1 @@
+to install this project toy need node ver 14 and mongo db
