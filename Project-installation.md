@@ -31,7 +31,7 @@ _\*simply copy the example file and rename it to `.env`_
 
 ## Instalation steps
 
-_\* This project is setup with `yarn workspaces` which means that you can call all your commands from the root directory and don;t have to `cd` into server or client directories to install or run any specific scripts_
+_\* This project is setup with `yarn workspaces` which means that you can call all your commands from the root directory and don't have to `cd` into server or client directories to install or run any specific scripts_
 
 1. Setup Database. If you are using docker you can use the `docker-compose.yml` file to setup mongodb, just run `docker-compose up -d`.
 2. In root directory run `yarn install` - all of the dependancies for client and server will be installed.
